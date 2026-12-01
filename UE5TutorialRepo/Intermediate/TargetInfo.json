@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "UE5TutorialRepo",
+			"Path": "..\\Source\\UE5TutorialRepo.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "UE5TutorialRepoEditor",
+			"Path": "..\\Source\\UE5TutorialRepoEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\betas\\OneDrive\\Documents\\GitHub\\UE5TutorialRepo2\\UE5TutorialRepo\\Source\\UE5TutorialRepo\\UE5TutorialRepo.Build.cs",
+		"C:\\Users\\betas\\OneDrive\\Documents\\GitHub\\UE5TutorialRepo2\\UE5TutorialRepo\\Source\\UE5TutorialRepo.Target.cs",
+		"C:\\Users\\betas\\OneDrive\\Documents\\GitHub\\UE5TutorialRepo2\\UE5TutorialRepo\\Source\\UE5TutorialRepoEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.4"
+}

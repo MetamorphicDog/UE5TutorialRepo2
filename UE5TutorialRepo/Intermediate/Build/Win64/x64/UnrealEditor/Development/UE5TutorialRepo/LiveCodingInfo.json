@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.UE5TutorialRepo.gen.cpp.obj": [
+			"ProximityDoor.gen.cpp.obj",
+			"UE5TutorialRepo.init.gen.cpp.obj"
+		]
+	}
+}

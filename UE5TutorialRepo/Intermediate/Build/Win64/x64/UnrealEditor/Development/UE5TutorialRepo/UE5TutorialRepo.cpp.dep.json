@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\betas\\onedrive\\documents\\github\\ue5tutorialrepo2\\ue5tutorialrepo\\source\\ue5tutorialrepo\\ue5tutorialrepo.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\betas\\onedrive\\documents\\github\\ue5tutorialrepo2\\ue5tutorialrepo\\intermediate\\build\\win64\\x64\\ue5tutorialrepoeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_4.h.pch",
+        "Includes": [
+            "c:\\users\\betas\\onedrive\\documents\\github\\ue5tutorialrepo2\\ue5tutorialrepo\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ue5tutorialrepo\\definitions.ue5tutorialrepo.h",
+            "c:\\users\\betas\\onedrive\\documents\\github\\ue5tutorialrepo2\\ue5tutorialrepo\\source\\ue5tutorialrepo\\ue5tutorialrepo.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

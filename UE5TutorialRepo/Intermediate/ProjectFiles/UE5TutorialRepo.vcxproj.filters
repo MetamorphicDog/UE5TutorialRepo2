@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\LPN_Essentials_426.png" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\UE5TutorialRepo.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\UE5TutorialRepoEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\UE5TutorialRepo">
+      <UniqueIdentifier>{43A392EA-13BD-3E36-A304-C6992D24177D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\UE5TutorialRepo\Private">
+      <UniqueIdentifier>{8313B145-FAB8-3691-BFFC-F53D0F868B8E}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UE5TutorialRepo\Private\ProximityDoor.cpp">
+      <Filter>Source\UE5TutorialRepo\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\UE5TutorialRepo\Public">
+      <UniqueIdentifier>{46F93710-C7CA-3233-9817-FAB5FA831FA0}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\UE5TutorialRepo\Public\ProximityDoor.h">
+      <Filter>Source\UE5TutorialRepo\Public</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\UE5TutorialRepo\UE5TutorialRepo.Build.cs">
+      <Filter>Source\UE5TutorialRepo</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\UE5TutorialRepo\UE5TutorialRepo.cpp">
+      <Filter>Source\UE5TutorialRepo</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UE5TutorialRepo\UE5TutorialRepo.h">
+      <Filter>Source\UE5TutorialRepo</Filter>
+    </ClInclude>
+    <None Include="..\..\UE5TutorialRepo.uproject" />
+  </ItemGroup>
+</Project>
