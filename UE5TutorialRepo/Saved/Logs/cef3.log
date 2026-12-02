@@ -1,10 +1,33 @@
-[41352:27528:1201/234210.614:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[41352:31140:1201/234210.649:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[41352:27528:1201/234210.657:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[28512:18656:1201/234215.309:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C7093EBFA6F9E2B813D6EAC57B244578 will be ignored
-[31968:22352:1201/234217.639:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[31968:22352:1201/234218.333:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[41352:27528:1201/234219.640:ERROR:device_event_log_impl.cc(196)] [23:42:19.312] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[31968:22352:1201/234232.313:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[31968:22352:1201/234247.697:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[41352:27528:1202/000430.093:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[34440:38356:1202/142835.001:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[34440:41264:1202/142835.317:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[34440:38356:1202/142835.393:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[34440:38356:1202/142844.523:ERROR:device_event_log_impl.cc(196)] [14:28:44.185] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[44304:11504:1202/142845.184:ERROR:backend_impl.cc(989)] Critical error found -8
+[44304:11504:1202/142845.223:WARNING:storage_block-inl.h(138)] Failed data load.
+[44304:11504:1202/142845.223:WARNING:storage_block-inl.h(138)] Failed data load.
+[44304:11504:1202/142845.225:WARNING:storage_block-inl.h(138)] Failed data load.
+[44304:11504:1202/142845.226:ERROR:entry_impl.cc(955)] Failed to save user data
+[44304:11504:1202/142845.226:ERROR:entry_impl.cc(955)] Failed to save user data
+[16792:24968:1202/142845.847:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-0BD886DAB46C29AF11E5CAA7D344900F will be ignored
+[44304:39640:1202/142847.235:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[44304:39640:1202/142847.952:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[41564:18760:1202/142848.830:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[41564:30028:1202/142848.872:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[41564:30028:1202/142848.872:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[41564:30028:1202/142848.873:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[34440:36092:1202/142850.522:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[34440:38356:1202/142850.860:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34440:38356:1202/142850.861:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34440:38356:1202/142850.861:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34440:38356:1202/142850.861:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34440:36092:1202/142851.186:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34752:21384:1202/142852.841:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[34752:36392:1202/142852.913:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[34752:36392:1202/142852.913:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[34752:36392:1202/142852.913:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[34752:21384:1202/142853.784:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[44304:39640:1202/142859.297:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[44304:39640:1202/142911.930:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[19052:15852:1202/143059.381:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[19052:15852:1202/143059.381:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[34440:38356:1202/152514.386:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
