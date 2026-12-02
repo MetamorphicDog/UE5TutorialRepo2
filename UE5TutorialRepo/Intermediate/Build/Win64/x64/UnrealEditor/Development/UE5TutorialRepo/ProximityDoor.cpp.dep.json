@@ -7,7 +7,11 @@
         "Includes": [
             "c:\\users\\betas\\onedrive\\documents\\github\\ue5tutorialrepo2\\ue5tutorialrepo\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ue5tutorialrepo\\definitions.ue5tutorialrepo.h",
             "c:\\users\\betas\\onedrive\\documents\\github\\ue5tutorialrepo2\\ue5tutorialrepo\\source\\ue5tutorialrepo\\public\\proximitydoor.h",
-            "c:\\users\\betas\\onedrive\\documents\\github\\ue5tutorialrepo2\\ue5tutorialrepo\\intermediate\\build\\win64\\unrealeditor\\inc\\ue5tutorialrepo\\uht\\proximitydoor.generated.h"
+            "c:\\users\\betas\\onedrive\\documents\\github\\ue5tutorialrepo2\\ue5tutorialrepo\\intermediate\\build\\win64\\unrealeditor\\inc\\ue5tutorialrepo\\uht\\proximitydoor.generated.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\components\\boxcomponent.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\components\\shapecomponent.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\shapecomponent.generated.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\boxcomponent.generated.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

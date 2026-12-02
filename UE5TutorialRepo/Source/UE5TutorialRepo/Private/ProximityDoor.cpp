@@ -83,7 +83,7 @@ void AProximityDoor::OnTriggerEnd(UPrimitiveComponent* OverlappedComponent, AAct
 	}
 
 	PlayersInside = FMath::Max(PlayersInside - 1, 0);
-	if (PlayersInside == 0);
+	if (PlayersInside == 0)
 	{
 		TargetAngle = 0.0f;
 		SetActorTickEnabled(true);
